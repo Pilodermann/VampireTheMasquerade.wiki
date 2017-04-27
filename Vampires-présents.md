@@ -1,7 +1,8 @@
 ## Les Brujahs :
-Les brujahs se rassemble habituellement dans la bourse du travail (https://fr.wikipedia.org/wiki/Bourse_du_travail_de_Lyon)
+Les brujahs se rassemblent habituellement dans la bourse du travail (https://fr.wikipedia.org/wiki/Bourse_du_travail_de_Lyon)
 
 ## Les Gangrels :
+Les gangrels se retrouvent régulièrement au parc de la Tête d'Or (https://fr.wikipedia.org/wiki/Parc_de_la_T%C3%AAte_d%27or)
 
 ## Les Malkaviens :
 
