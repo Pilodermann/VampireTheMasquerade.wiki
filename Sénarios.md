@@ -1,3 +1,6 @@
+## Contexte :
+29 juin 1979 : Une explosion dans l’usine Givaudan France (une usine de parfums), située rue Paul Cazeneuve dans le quartier des États-Unis (Lyon), tue un ouvrier et en blesse 11 autres. Le tiers de l’usine est détruit. Ce sinistre provoque l’inquiétude des habitants et pose le problème des industries dangereuses, à l’origine établies en banlieue mais rattrapées par l’expansion urbaine.
+
 ## Trame principale :
 La cité de Lyon vient de connaitre un assaut sans précédent. A Paris, comme ailleurs, personne ne sait vraiment ce qui s'est passé. Nombres d'anciens ont disparus en se sacrifiant, mais la menace semble écartée.
 Les personnages sont de nouveaux anciens, ils viennent d'être promus suite à leurs actions aillant permis de contrer une importante meute du Sabbat. Forts de cette expérience, ils sont envoyés à Lyon pour guider la cité et l'aider à se relever.
