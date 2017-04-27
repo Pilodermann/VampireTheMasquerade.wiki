@@ -1,6 +1,6 @@
 ## Trame principale :
-La cité de Lyon vient de connaitre un assaut sans précédent
-Les personnages sont de nouveaux anciens. Ils viennent d'être promus et sont dans la foulée envoyer à Lyon pour reformer la cité.
+La cité de Lyon vient de connaitre un assaut sans précédent. A Paris, comme ailleurs, personne ne sait vraiment ce qui s'est passé. Nombres d'anciens ont disparus en se sacrifiant, mais la menace semble écartée.
+Les personnages sont de nouveaux anciens, ils viennent d'être promus suite à leurs actions aillant permis de contrer une importante meute du Sabbat. Forts de cette expérience, ils sont envoyés à Lyon pour guider la cité et l'aider à se relever.
 
 ## Trames scénaristiques
 ### Les nouveaux venus
