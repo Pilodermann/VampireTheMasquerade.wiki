@@ -8,9 +8,11 @@ Les gangrels se retrouvent régulièrement au parc de la Tête d'Or (https://fr.
 
 ## Les Malkaviens :
 * Allan Kardec (https://fr.wikipedia.org/wiki/Allan_Kardec)
+
 ## Les Nosferatus :
 
 ## Les Toreadors :
+* Ninon Vallin (https://fr.wikipedia.org/wiki/Ninon_Vallin) : Faire un lien avec Natalie Dessay (https://fr.wikipedia.org/wiki/Natalie_Dessay)
 
 ## Les Tremeres :
 
