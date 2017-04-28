@@ -7,7 +7,7 @@ Les brujahs se rassemblent habituellement dans la bourse du travail (https://fr.
 Les gangrels se retrouvent régulièrement au parc de la Tête d'Or (https://fr.wikipedia.org/wiki/Parc_de_la_T%C3%AAte_d%27or)
 
 ## Les Malkaviens :
-
+* Allan Kardec (https://fr.wikipedia.org/wiki/Allan_Kardec)
 ## Les Nosferatus :
 
 ## Les Toreadors :
