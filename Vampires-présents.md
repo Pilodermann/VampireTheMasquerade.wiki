@@ -7,7 +7,9 @@ Les brujahs se rassemblent habituellement dans la bourse du travail (https://fr.
 Les gangrels se retrouvent régulièrement au parc de la Tête d'Or (https://fr.wikipedia.org/wiki/Parc_de_la_T%C3%AAte_d%27or)
 
 ## Les Malkaviens :
-* Allan Kardec (https://fr.wikipedia.org/wiki/Allan_Kardec)
+* Allan Kardec (https://fr.wikipedia.org/wiki/Allan_Kardec) Ancilla
+* nom russe féminin, ancienne malkave et gardienne de l'atrium, elle a perdu son infant dans l'incendie, mais semble toujours être en train de lui parler. Elle semble encore plus folle maintenant, peut elle réellement parler aux fantomes?
+Elle gère l'atrium, qui se situe dans les anciens greniers de Lyon
 
 ## Les Nosferatus :
 
