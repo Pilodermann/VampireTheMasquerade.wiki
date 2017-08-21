@@ -26,8 +26,13 @@ Un sortilège empêche toute forme de violence dans la ville et rend les gens sy
 ## Menaces : 
 ### Les vampires
 #### Les Baalis
-Des serviteurs du Démon sont infiltrés en ville, ce sont eux les responsables de l'apparition du monstre qui a détruit les anciens occupants de la cité. Malheureusement il a fallut sacrifier une partie des membres du culte pour en arrivée là.
-Le peu qui a survécu panse ses plaies, cultive ses adorateurs humains et cherche à réussir là où les autres ont échoué à faire revenir leur maître.
+Un groupe de vampires Baalis est actif en ville.
+Ce sont des descendants de Moloch, ils agissent en secret et ont infiltré la camarilla.
+Il est composés d'au moins 2 anciens de 7e génération (Passant pour un Toréador et un ventrue), de 3 ancillas (l'un est infiltré chez les nosferatus grâce à sa maîtrise de vicissitude, un autre est ventrue et le dernier toréador).
+Ils avaient des nouveaux nés, mais ils ont été sacrifiés pour réaliser l'incantation pour libérer un démon, ce qui a détruit la parfumerie et les membres de la cité. Malheureusement ça n'a pas réussi, mais ils sont plus proche que jamais de réussir.
+
+Le toréador ancien possède un lieu de débauche, un club échangiste S/M où les humains peuvent laisser libre cours à leurs vices, les rendant peu à peu facile à posséder pour des démons mineurs. C'est également un bon endroit pour les rassemblements du culte.
+
  
 #### Les Sethites
 Implantés à Marseille et dans l'Ouest de la côte d'Azur, les enfants de Seth cherche à agrandir leur territoire.
