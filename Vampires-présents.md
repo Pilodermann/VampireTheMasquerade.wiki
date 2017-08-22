@@ -21,5 +21,10 @@ Les gangrels se retrouvent régulièrement au parc de la Tête d'Or (https://fr.
 * Ninon Vallin (https://fr.wikipedia.org/wiki/Ninon_Vallin) : Faire un lien avec Natalie Dessay (https://fr.wikipedia.org/wiki/Natalie_Dessay)
 
 ## Les Tremeres :
+   Les tremeres sont peu nombreux et peu dotés, il y a 2 ancilla et 2 apprentis).
+* Christophe Korki, tremere, ancilla, 10e génération. C'est un homme d'1m80 avec une forte carrure, des cheveux noir long et un bouc. Il est passionné de mathématiques, d’électronique et de nouvelles technologies. Il passe beaucoup de temps à bricoler dans le garage de la chanterie. (Auspex 3, thaumaturgie 4 (Alchemy 4, Technomancy 3, Levinbolt 3))
+* Thomas Wallace, tremere, ancilla, 9e génération. C'est un bel homme d'1m70 très avenant. C'est un mondain, il passe beaucoup de temps dans l'éliséum ou dans l'atrium. Il est responsable de la chanterie et des 2 apprentis (Auspex 2, thaumaturgie 4(Sang 4, Feu 3, biothaumaturgie  2) Domination 4, Vicissitude 3).
+* Monique Dumont, tremere, nouvelle-née, 10e génération. C'est une femme brune dans la norme. (Auspex 1, thaumaturgie 2(Sang 2, Feu 2)
+* Marcel Claude, tremere, nouveau-né, 11e génération. C'est un petit homme chauve, la 40aine. (Auspex 1, thaumaturgie 2(Sang 2, Feu 2)
 
 ## Les Autres :
