@@ -17,3 +17,5 @@ https://images4.wikia.nocookie.net/whitewolf/images/a/a0/V20Companion.jpg
 https://s-media-cache-ak0.pinimg.com/736x/5c/c6/29/5cc629f096003caf3ce58f8948a7064b--vampire-masquerade-vampire-art.jpg
 https://s-media-cache-ak0.pinimg.com/736x/5d/2a/e2/5d2ae2a699b66909ca27bd9b9273b519--vampire-art-green-marble.jpg
 http://img.au.gpncdn.com/article_title_medium/f1b5068feb72933a681eb3dc8f040ad3.jpeg
+http://s.newsweek.com/sites/www.newsweek.com/files/2015/02/12/shadows.jpg
+
