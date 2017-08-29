@@ -4,7 +4,15 @@ Les brujahs se rassemblent habituellement dans la bourse du travail (https://fr.
 * André Lassagne (https://fr.wikipedia.org/wiki/Andr%C3%A9_Lassagne http://www.france-libre.net/andre-lassagne/)
 
 ## Les Gangrels :
+Il y a 11 gangrels à Lyon, 3 sont anciens, 4 ancillas et 4 nouveaux nés.
+Ils sont répartis en 3 groupes, celui d'Eurydice (1 ancilla et 2 nouveaux nés), celui de Tiberius (3 ancillas et 1 nouveau né) et celui de Jacquot (et sa compagne Flora, une nouvelle née hippie, véganne et new age).
+Jacquot et Flora vivent dans une exploitation agricole (bovins, ovins) à l'Est de Saint-Fortunat. Ils sont assez déconnectés de la vie de la cité.
+
 Les gangrels se retrouvent régulièrement au parc de la Tête d'Or (https://fr.wikipedia.org/wiki/Parc_de_la_T%C3%AAte_d%27or)
+
+* Eurydice, Primogène gangrel, 6e génération, pro Villon, née au XIe siècle, elle est en conflit avec Tiberius pour le contrôle du clan et l'orientation à lui donner. Elle gère le côté 6e arrondissement.
+
+* Tiberius, Ancien 6e génération, né au Xe siècle. Il est pour une indépendance vis-à-vis de la capitale. Il sera sûrement candidat au poste de prince. Depuis la mort de 3 gangrels dans l'incendie, il a la majorité et pourrait devenir Primogène lors du prochain vote. Il gère le côté 4e arrondissement.
 
 ## Les Malkaviens :
 * Allan Kardec (https://fr.wikipedia.org/wiki/Allan_Kardec) Ancilla
