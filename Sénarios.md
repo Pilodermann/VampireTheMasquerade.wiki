@@ -9,8 +9,9 @@ Les personnages sont de nouveaux anciens, ils viennent d'être promus suite à l
 ### Les nouveaux venus
 La ville de Lyon a subit une attaque (Sabbat, Loup garous, démon, autre chose?), des 53 vampires de la cité, il en reste une poignée, de l'Elyseum il ne reste que des cendres,  et ceux qui ont survécu ne sont pas parmi les plus forts (ou les plus courageux).
 
-### Le serpent qui migre
+### Le serpent qui siffle
 La ville de Marseille, et d'autres parties de la côte d'Azur sont contrôlée par les enfants de Seth. L'affaiblissement de la Camarilla à Lyon leur offre une porte pour continuer vers le nord et Paris. Mais il faut frapper vite la cité se renforce et la proportion d'espions dans la population diminue.
+La banlieue de Lyon est régulièrement victime de tension ( http://www.liberation.fr/evenement/2006/10/27/trente-ans-de-violences-urbaines_55599 ) Les sethites ont probablement encouragé la police a avoir des dirigeants racistes et un groupe de goules est infiltré dans la cité (animateur pour jeune, responsable religieux, conseiller d'orientation, ...)
 
 ### Les pieds dans l'eau
 Les fées aquatiques souffrent de la pollution de l'eau, déjà, suite aux deux pollutions du 13 juillets 1971 et de 1976, elles avaient envoyé un signal fort, le 22 décembre 1976, en s'attaquant à un car d'enfants, noyant 13 enfants et une accompagnatrice et laissant en vie 9 autres enfants pour qu'ils portent le message.
